@@ -123,7 +123,6 @@ MEDISTICK/
 
 ## Contributors and acknowledgements
 **Team:** Muthu Kumar G, Pavithra R, Sowmitha P U  
-**Guide:** Dr. R. Sundar · **Head of Department:** Dr. S. Praveen Chakkravarthy
 
 The team thanks the management, principal, project coordinator and staff of Dr. N.G.P. Institute of Technology.
 
